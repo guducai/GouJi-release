@@ -1,0 +1,62 @@
+# CI 诊断 run=49209681356
+生成时间 2026-12-14T04:08:43
+
+run status=completed
+
+## macOS (arm64)  status=completed conclusion=failure
+   2026-12-14T04:04:27Z -> 2026-12-14T04:06:19Z
+   - [1] Set up job: success
+   - [2] Run actions/checkout@v4: success
+   - [3] 读取版本号: success
+   - [4] Run subosito/flutter-action@v2: success
+   - [5] 生成 macOS 工程（仓库不含 macos/ 目录）: success
+   - [6] Run flutter pub get: success
+   - [7] 构建 macOS Release: success
+   - [8] 打包 zip: success
+   - [9] Run actions/upload-artifact@v4: failure  <== FAILED
+   - [17] Post Run subosito/flutter-action@v2: success
+   - [18] Post Run actions/checkout@v4: success
+   - [19] Complete job: success
+   日志读取失败 HTTP 401
+
+## macOS (intel)  status=completed conclusion=failure
+   2026-12-14T04:04:28Z -> 2026-12-14T04:08:35Z
+   - [1] Set up job: success
+   - [2] Run actions/checkout@v4: success
+   - [3] 读取版本号: success
+   - [4] Run subosito/flutter-action@v2: success
+   - [5] 生成 macOS 工程（仓库不含 macos/ 目录）: success
+   - [6] Run flutter pub get: success
+   - [7] 构建 macOS Release: success
+   - [8] 打包 zip: success
+   - [9] Run actions/upload-artifact@v4: failure  <== FAILED
+   - [17] Post Run subosito/flutter-action@v2: success
+   - [18] Post Run actions/checkout@v4: success
+   - [19] Complete job: success
+   日志读取失败 HTTP 401
+
+## iOS (unsigned ipa)  status=completed conclusion=failure
+   2026-12-14T04:04:27Z -> 2026-12-14T04:06:26Z
+   - [1] Set up job: success
+   - [2] Run actions/checkout@v4: success
+   - [3] 读取版本号: success
+   - [4] Run subosito/flutter-action@v2: success
+   - [5] Run flutter pub get: success
+   - [6] 构建 xcarchive（不签名）: success
+   - [7] 打包未签名 ipa: success
+   - [8] Run actions/upload-artifact@v4: failure  <== FAILED
+   - [15] Post Run subosito/flutter-action@v2: success
+   - [16] Post Run actions/checkout@v4: success
+   - [17] Complete job: success
+   日志读取失败 HTTP 401
+
+## 追加到 GouJi-release  status=in_progress conclusion=None
+   2026-12-14T04:08:39Z -> None
+   - [1] Set up job: success
+   - [2] Run actions/checkout@v4: None
+   - [3] 写入 CI 诊断到公开仓: None
+   - [4] Run actions/download-artifact@v4: None
+   - [5] 构建结果诊断: None
+   - [6] 检查待发布文件: None
+   - [7] 上传到 v<版本> Release: None
+   - [14] Post Run actions/checkout@v4: None
